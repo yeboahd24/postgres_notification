@@ -1,0 +1,15 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+.git
+.gitignore
+.idea
+.vscode
+.env
+docker-compose.yml
+Dockerfile
+README.md
